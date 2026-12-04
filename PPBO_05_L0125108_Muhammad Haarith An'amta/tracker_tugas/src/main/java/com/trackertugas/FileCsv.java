@@ -10,7 +10,7 @@ import java.util.ArrayList;
 public class FileCsv {
     private final String namaFile = "data_tugas.csv";
 
-    public void simpanData(ArrayList<Tugas> daftarTugas) {
+    public boolean simpanData(ArrayList<Tugas> daftarTugas) {
         // File I/O: menulis data tugas ke file CSV.
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(namaFile))) {
             for (int i = 0; i < daftarTugas.size(); i++) {
@@ -40,10 +40,13 @@ public class FileCsv {
         } catch (IOException e) {
             // Exception: menangani kesalahan saat menulis file.
             System.out.println("Gagal menyimpan data: " + e.getMessage());
+            return false;
         } catch (IllegalArgumentException e) {
             // Exception: menangani data yang kosong.
             System.out.println("Data tidak valid: " + e.getMessage());
+            return false;
         }
+        return true;
     }
 
     public ArrayList<Tugas> bacaData() {

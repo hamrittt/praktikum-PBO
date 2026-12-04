@@ -21,10 +21,10 @@ Program ini adalah aplikasi desktop berbasis **JavaFX** untuk mencatat, mengelol
 ## Screenshot Aplikasi
 
 ### 1. Tampilan Utama & Daftar Tugas
-![Tampilan Utama Aplikasi](screenshots/Screenshot 2026-12-04 181207.png)
+![Tampilan Utama Aplikasi](screenshots/TampilanUtamaAplikasi.png)
 
 ### 2. Fitur Mencari Data
-![Fitur Pencarian Data](screenshots/Screenshot 2026-12-04 182053.png)
+![Fitur Pencarian Data](screenshots/FiturPencarianData.png)
 
 ### 3. Fitur Menambahkan Data ke CSV
-![Fitur Tambah Data CSV](screenshots/Screenshot 2026-12-04 181428.png)
+![Fitur Tambah Data CSV](screenshots/FiturTambahDataCSV.png)
